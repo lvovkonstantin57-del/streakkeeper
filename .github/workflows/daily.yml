@@ -17,11 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Generate daily art
         run: |
           python3 - <<'PY'
-          from datetime import date
           from pathlib import Path
           import random
           from zoneinfo import ZoneInfo
